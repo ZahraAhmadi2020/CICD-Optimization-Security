@@ -1,0 +1,14 @@
+{
+  "name": "catch-the-star",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vite": "^6.2.3",
+    "vitest": "^2.1.3"
+  }
+}
